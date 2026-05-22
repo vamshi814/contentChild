@@ -4,4 +4,10 @@
 <app-child1>
     <h3>Parent title: {{name}}</h3>
     <p #para1>the quick brown fox jumps over the lazy dog the quick brown fox jumps over the lazy dog the quick brown fox jumps over the lazy dog</p>
+    <p #para1>the quick brown fox jumps over the lazy dog the quick brown fox jumps over the lazy dog the quick brown fox ps over the lazy dog</p>
+    <p #para1>the quick brown fox jumps over the lazy dog the quick brown fox jumps over the l dog the quick brown fox jumps over the lazy dog</p>
+    <!-- test child property binding used to give input from parent to child -->
+    <app-testchild [name]="'john'"></app-testchild>
+    <app-testchild [name]="'smith'"></app-testchild>
+    <app-testchild [name]="'abraham'"></app-testchild>
 </app-child1>

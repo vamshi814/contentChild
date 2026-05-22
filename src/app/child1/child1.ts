@@ -1,4 +1,4 @@
-import { Component, ContentChild, ElementRef } from '@angular/core';
+import { Component, ContentChild, ContentChildren, ElementRef, QueryList } from '@angular/core';
 
 
 @Component({
@@ -9,12 +9,18 @@ import { Component, ContentChild, ElementRef } from '@angular/core';
 })
 export class Child1 {
 
+   name : string = "charan";
+
   @ContentChild('para1') para1Property : ElementRef | undefined;
 
-  name : string = "charan";
+ @ContentChildren('para1') paraEls: QueryList<ElementRef> | undefined;
 
   sendData(){
-    console.log(this.para1Property?.nativeElement.textContent);
+    // console.log(this.para1Property?.nativeElement.textContent);
+
+    console.log(this.paraEls?.forEach((el)=>{
+      console.log(el.nativeElement.textContent);
+    }));
   }
 
 }
