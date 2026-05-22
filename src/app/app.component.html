@@ -1,0 +1,19 @@
+<h1>Content Child</h1>
+<hr>
+<p>-----------app component-------------</p>
+<!-- not shown directly  -->
+<ng-template #myref>
+  <h3>this a template</h3>
+  <p>This is a paragraph inside the template.</p>
+</ng-template>
+<!-- wee are calling here using ngtemplateoutlet only here will display , -->
+<p>
+  basically this content <br>< h3 >this a template < / h3>
+  < p>This is a paragraph inside the template. < / p>
+  <br>bot shown directly
+  <br>only after *ngTemplateOutlet="myref" this content will be shown
+</p>
+<ng-container *ngTemplateOutlet="myref"></ng-container>
+<hr>
+
+<app-parent1></app-parent1>
